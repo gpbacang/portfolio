@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geraldine Bacang — CV</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #166534;
+      --text: #111111;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text);
+      font-size: 11pt;
+      line-height: 1.6;
+      background: #fff;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 40px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    /* ── Header ── */
+    header { margin-bottom: 28px; }
+
+    h1 {
+      font-size: 26pt;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .headline {
+      color: var(--muted);
+      font-size: 10.5pt;
+      margin-bottom: 12px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      font-size: 9.5pt;
+      color: var(--muted);
+    }
+
+    .contact a { color: var(--muted); }
+
+    /* ── Sections ── */
+    section { margin-bottom: 24px; padding-top: 24px; }
+    section:first-of-type { padding-top: 0; }
+
+    h2 {
+      font-size: 9pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 14px;
+    }
+
+    /* ── Summary ── */
+    .summary p { color: #374151; font-size: 10.5pt; }
+
+    /* ── Experience ── */
+    .job { margin-bottom: 18px; }
+    .job:last-child { margin-bottom: 0; }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 11pt;
+    }
+
+    .job-period {
+      font-size: 9.5pt;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .job-company {
+      font-size: 10pt;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .job ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .job ul li {
+      font-size: 10pt;
+      color: #374151;
+      padding-left: 12px;
+      position: relative;
+      margin-bottom: 3px;
+    }
+
+    .job ul li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: #D1D5DB;
+    }
+
+    /* ── Projects ── */
+    .project { margin-bottom: 14px; }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .project-name {
+      font-weight: 600;
+      font-size: 11pt;
+    }
+
+    .project-status {
+      font-size: 9pt;
+      color: var(--muted);
+    }
+
+    .project-tech {
+      font-size: 9.5pt;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .project p {
+      font-size: 10pt;
+      color: #374151;
+    }
+
+    /* ── Skills ── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px 16px;
+    }
+
+    .skills-grid span {
+      font-size: 10pt;
+      color: #374151;
+    }
+
+    /* ── Two-column layout for Education + Languages ── */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 40px;
+    }
+
+    /* ── Education ── */
+    .edu-item { margin-bottom: 10px; }
+
+    .edu-item .school {
+      font-weight: 600;
+      font-size: 10.5pt;
+    }
+
+    .edu-item .degree {
+      font-size: 10pt;
+      color: #374151;
+    }
+
+    .edu-item .year {
+      font-size: 9.5pt;
+      color: var(--muted);
+    }
+
+    /* ── Languages ── */
+    .lang-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10pt;
+      margin-bottom: 4px;
+    }
+
+    .lang-item span:last-child { color: var(--muted); font-size: 9.5pt; }
+
+    /* ── Print ── */
+    @media print {
+      body { padding: 32px 36px; }
+      @page { margin: 0; size: A4; }
+    }
+
+    section, .job, .project, .edu-item, .two-col {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Geraldine Bacang</h1>
+    <p class="headline">Frontend Engineer · Vue.js · TypeScript · React · Stockholm, Sweden</p>
+    <div class="contact">
+      <span>+46 72 966 0243</span>
+      <a href="mailto:geraldine.bacang@gmail.com">geraldine.bacang@gmail.com</a>
+      <a href="https://www.linkedin.com/in/geraldinebacang">linkedin.com/in/geraldinebacang</a>
+      <a href="https://github.com/gpbacang">github.com/gpbacang</a>
+    </div>
+  </header>
+
+  <section class="summary">
+    <h2>Summary</h2>
+    <p>Frontend Engineer with 10+ years building production applications in healthcare and aviation — two industries where the UI has to work, every time. I specialise in Vue.js, React, and TypeScript, with end-to-end ownership of component libraries, design systems, and WCAG accessibility. I reach into Django/Python when the feature calls for it.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Frontend Developer</span>
+        <span class="job-period">Aug 2020 – Present</span>
+      </div>
+      <div class="job-company">Prorenata AB · Sweden</div>
+      <ul>
+        <li>Worked across 5 modern Vue.js apps and a legacy Backbone.js system, collaborating with backend engineers, QA, and product owners across squads.</li>
+        <li>Co-created the design system and foundation UI component library adopted across all 5 modern apps, establishing visual consistency and accelerating development team-wide.</li>
+        <li>Played a key role in migrating the gallring (thinning) module from the legacy Backbone.js codebase to modern Vue.js, TypeScript, and Tailwind.</li>
+        <li>Defined frontend architecture for the modern stack — folder and component structure, build tooling configuration — adopted as the standard across new apps.</li>
+        <li>Built deep domain expertise across 6 years, serving as a key technical reference for both legacy and modern systems when the team needs context or guidance.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Senior Software Engineer</span>
+        <span class="job-period">Jan 2018 – Aug 2020</span>
+      </div>
+      <div class="job-company">Click Aviation Network · Dubai, UAE</div>
+      <ul>
+        <li>Frontend architect, designer, and developer on a catering app for passengers and crew to pre-order in-flight meals, delivered across web and mobile.</li>
+        <li>Contributed to a charter flight mobile app enabling passengers to search, book, and request chartered flights.</li>
+        <li>Contributed to a hotel booking web app for travel agents to search and manage accommodation on behalf of clients.</li>
+        <li>Designed wireframes and user flows in Adobe XD, establishing visual consistency across the product.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Robot Application / Frontend Developer</span>
+        <span class="job-period">Jun 2015 – Nov 2017</span>
+      </div>
+      <div class="job-company">G-Angle Entertainment Cebu · Cebu, Philippines</div>
+      <ul>
+        <li>Developed interactive applications for the Pepper humanoid robot, combining frontend technologies with robot-specific SDKs.</li>
+        <li>Created engaging user interfaces in JavaScript, HTML, and CSS, tailored to Pepper's tablet and speech interactions.</li>
+        <li>Integrated robot behaviors, speech recognition, and gestures using NAOqi SDK and Choregraphe.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <div class="project-header">
+        <span class="project-name">Roam</span>
+        <span class="project-status">In progress</span>
+      </div>
+      <div class="project-tech">React Native · Expo · TypeScript</div>
+      <p>A collaborative travel app for planning trips with a group — coordinate destinations, vote on ideas, and stay organised from first idea to final itinerary.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span>Vue.js / Nuxt</span>
+      <span>TypeScript</span>
+      <span>JavaScript</span>
+      <span>React / React Native</span>
+      <span>Ionic / Cordova</span>
+      <span>Tailwind CSS</span>
+      <span>Backbone.js</span>
+      <span>Django / Python</span>
+      <span>Figma / Adobe XD</span>
+      <span>WCAG Accessibility</span>
+      <span>Design Systems</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="school">STI College</div>
+        <div class="degree">Associate's Degree, Computer Technology</div>
+      </div>
+      <div class="edu-item">
+        <div class="school">Academind</div>
+        <div class="degree">Flutter &amp; Dart – The Complete Guide</div>
+        <div class="year">2020</div>
+      </div>
+      <div class="edu-item">
+        <div class="school">Academind</div>
+        <div class="degree">Ionic 5 – Build iOS, Android &amp; Web Apps</div>
+        <div class="year">2019</div>
+      </div>
+      <div class="edu-item">
+        <div class="school">Academind</div>
+        <div class="degree">Vue JS 2 – The Complete Guide</div>
+        <div class="year">2018</div>
+      </div>
+      <div class="edu-item">
+        <div class="school">Academind</div>
+        <div class="degree">Angular – The Complete Guide</div>
+        <div class="year">2017</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div class="lang-item"><span>English</span><span>Full Professional</span></div>
+      <div class="lang-item"><span>Bisaya</span><span>Native</span></div>
+      <div class="lang-item"><span>Tagalog</span><span>Native</span></div>
+      <div class="lang-item"><span>Swedish</span><span>Limited Working</span></div>
+    </section>
+  </div>
+
+</body>
+</html>
